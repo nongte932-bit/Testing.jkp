@@ -5,7 +5,7 @@
 
 ## ใช้งาน
 
-ต้องตั้ง FiveM เป็น Windowed Borderless ไม่ใช่ Fullscreen แท้ ไม่งั้น overlay จะไม่แสดงทับเกม
+ต้องตั้ง FiveM เป็น Windowed ไม่งั้น overlay จะไม่แสดงทับเกม
 
 ```
 python jokpoon_timer.pyw
@@ -20,10 +20,6 @@ python jokpoon_timer.pyw
 - ปุ่มลัดเริ่มต้นคือ Ctrl+Alt+H ใช้ได้ขณะอยู่ในเกม
 
 ข้อมูลเก็บใน `timers.json` ข้างไฟล์โปรแกรม
-
-## สร้างเป็น .exe
-
-ต้องมี Python เฉพาะเครื่องที่ใช้สร้าง คนที่รับไฟล์ไปไม่ต้องมี
 
 | สคริปต์ | ผลลัพธ์ |
 |---|---|
